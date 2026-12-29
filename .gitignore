@@ -1,0 +1,5 @@
+.ruff_cache/
+.idea/
+.env.*.local
+node_modules/
+dist/
