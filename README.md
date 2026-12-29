@@ -1,0 +1,1 @@
+Globs GraphQL schema files across directories, compares type definitions as a unified diff, and supports a -n dry-run preview flag.
